@@ -1,0 +1,13 @@
+{
+  "name": "池池小窩 · MOOSCAR × 霍池",
+  "short_name": "池池小窩",
+  "description": "超擬真灰虎斑異國短毛貓 霍池（池池）3D 溫馨香港小窩互動遊戲。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4ede1",
+  "theme_color": "#5c4230",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
